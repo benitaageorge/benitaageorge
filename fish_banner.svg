@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 120" width="800" height="120" role="img" aria-label="hi, i'm benita ! cse '29 at rset. an ascii fish swims across the text.">
+  <style>
+    .title { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 700; font-size: 34px; fill: #24292f; }
+    .sub   { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; fill: #57606a; }
+    .fish  { font-family: "Courier New", Courier, monospace; font-weight: bold; font-size: 18px; fill: #0b2a6f; }
+    .bub   { font-family: "Courier New", Courier, monospace; font-weight: bold; font-size: 10px; fill: #4a78d4; }
+    @media (prefers-color-scheme: dark) {
+      .title { fill: #e6edf3; }
+      .sub   { fill: #9da7b3; }
+      .fish  { fill: #5b8def; }
+      .bub   { fill: #a9c4f5; }
+    }
+  </style>
+
+  <!-- your words -->
+  <text class="title" x="400" y="50" text-anchor="middle">hi, i'm benita !</text>
+  <text class="sub" x="400" y="92" text-anchor="middle">cse '29 at rset</text>
+
+  <!-- fish swims left to right through the words, then loops -->
+  <g>
+    <animateTransform attributeName="transform" type="translate"
+      from="-120 0" to="860 0" dur="14s" repeatCount="indefinite"/>
+
+    <!-- weaves up through the title and down through the subtitle -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 -14;0 0;0 14;0 0" dur="4s" repeatCount="indefinite"/>
+
+      <text class="fish" x="0" y="74" xml:space="preserve">&gt;&lt;(((&#186;&gt;</text>
+
+      <!-- bubbles from the mouth -->
+      <text class="bub" x="82" y="68">o
+        <animate attributeName="y" values="68;50" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0" dur="1.8s" repeatCount="indefinite"/>
+      </text>
+      <text class="bub" x="91" y="68">&#176;
+        <animate attributeName="y" values="68;48" dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0" dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
+      </text>
+      <text class="bub" x="100" y="68">.
+        <animate attributeName="y" values="68;52" dur="1.8s" begin="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0" dur="1.8s" begin="1.2s" repeatCount="indefinite"/>
+      </text>
+    </g>
+  </g>
+</svg>
