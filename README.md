@@ -1,5 +1,6 @@
 hi ! 
 i'm benita, a second year cse student at rajagiri, kakkanad. i love learning abt tech, tinkering with hardware and making games.
+<img src="fish_ascii.svg" width="100%" alt="ASCII fish swimming">
 <!--
 **benitaageorge/benitaageorge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
